@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FAQ Personalizado</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #ffffff;
+      margin: 0;
+      padding: 40px;
+    }
+
+    h1 {
+      text-align: left;
+      font-size: 28px;
+      margin-bottom: 20px;
+    }
+
+    .faq-container {
+      width: 100%;
+      max-width: 900px;
+      margin: auto;
+      background: #fff;
+      border-radius: 12px;
+      padding: 20px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    }
+
+    details {
+      border-bottom: 1px solid #ddd;
+      padding: 18px 0;
+      cursor: pointer;
+    }
+
+    summary {
+      font-size: 18px;
+      font-weight: 600;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      list-style: none;
+    }
+
+    summary::-webkit-details-marker {
+      display: none;
+    }
+
+    .arrow {
+      transition: 0.3s;
+      font-size: 20px;
+    }
+
+    details[open] .arrow {
+      transform: rotate(180deg);
+    }
+
+    p {
+      margin: 10px 0 0 0;
+      font-size: 16px;
+      color: #444;
+      line-height: 1.5;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Perguntas Frequentes</h1>
+
+  <div class="faq-container">
+
+    <details>
+      <summary>Quais formatos de cardápio digital vocês entregam? <span class="arrow">▼</span></summary>
+      <p>Entregamos o cardápio em formatos otimizados para o seu uso: <strong>PDF interativo de alta qualidade</strong> (ideal para WhatsApp Business e e-mail) e <strong>Imagens PNG/JPEG</strong> (para uso rápido no Instagram Stories, Google Fotos e Google Localização). Ele é feito para funcionar perfeitamente onde o seu cliente está.</p>
+    </details>
+
+    <details>
+      <summary>O preço inclui a criação das fotos ou dos textos? <span class="arrow">▼</span></summary>
+      <p><strong>Não.</strong> O serviço inclui a <strong>montagem profissional</strong> (design, organização e diagramação) dos textos e fotos que você já possui. Para garantir a entrega em poucas horas, o cliente deve nos fornecer o material pronto.</p>
+    </details>
+
+    <details>
+      <summary>Em quanto tempo meu cardápio fica pronto? <span class="arrow">▼</span></summary>
+      <p>Priorizamos a agilidade! Após você nos enviar todo o material (textos e fotos) e aprovar o rascunho inicial, a <strong>entrega final é feita em até 3h30</strong> (três horas e meia), dependendo do volume atual de pedidos.</p>
+    </details>
+
+    <details>
+      <summary>Como funciona a política de atualização pela metade do preço? <span class="arrow">▼</span></summary>
+      <p>Para ajudar o seu negócio a crescer sem preocupações, a <strong>primeira grande atualização</strong> que você solicitar (ex: mudança de preços ou inclusão de novos produtos) terá <strong>50% de desconto</strong> sobre o valor original pago pelo serviço.</p>
+    </details>
+
+    <details>
+      <summary>Se eu não gostar do resultado final, o que acontece? <span class="arrow">▼</span></summary>
+      <p>Nosso processo inclui a <strong>aprovação do rascunho</strong> antes da finalização, garantindo que você tenha controle total sobre a organização. Se, após a entrega, houver qualquer ajuste fino necessário, fazemos as <strong>pequenas correções</strong> para garantir sua total satisfação.</p>
+    </details>
+
+    <details>
+      <summary>Quais formatos de cardápio digital vocês entregam? <span class="arrow">▼</span></summary>
+      <p>Entregamos o cardápio em formatos otimizados para o seu uso: <strong>PDF interativo de alta qualidade</strong> (ideal para WhatsApp Business e e-mail) e <strong>Imagens PNG/JPEG</strong> (para uso rápido no Instagram Stories, Google Fotos e Google Localização). Ele é feito para funcionar perfeitamente onde o seu cliente está.</p>
+    </details>
+
+    <details>
+      <summary>O preço inclui a criação das fotos ou dos textos? <span class="arrow">▼</span></summary>
+      <p><strong>Não.</strong> O serviço inclui a <strong>montagem profissional</strong> (design, organização e diagramação) dos textos e fotos que você já possui. Para garantir a entrega em poucas horas, o cliente deve nos fornecer o material pronto.</p>
+    </details>
+
+    <details>
+      <summary>Em quanto tempo meu cardápio fica pronto? <span class="arrow">▼</span></summary>
+      <p>Priorizamos a agilidade! Após você nos enviar todo o material (textos e fotos) e aprovar o rascunho inicial, a <strong>entrega final é feita em até 3h30</strong> (três horas e meia), dependendo do volume atual de pedidos.</p>
+    </details>
+
+    <details>
+      <summary>Como funciona a política de atualização pela metade do preço? <span class="arrow">▼</span></summary>
+      <p>Para ajudar o seu negócio a crescer sem preocupações, a <strong>primeira grande atualização</strong> que você solicitar (ex: mudança de preços ou inclusão de novos produtos) terá <strong>50% de desconto</strong> sobre o valor original pago pelo serviço.</p>
+    </details>
+
+    <details>
+      <summary>Se eu não gostar do resultado final, o que acontece? <span class="arrow">▼</span></summary>
+      <p>Nosso processo inclui a <strong>aprovação do rascunho</strong> antes da finalização, garantindo que você tenha controle total sobre a organização. Se, após a entrega, houver qualquer ajuste fino necessário, fazemos as <strong>pequenas correções</strong> para garantir sua total satisfação.</p>
+    </details>
+
+    <details>
+      <summary>Quais formatos de cardápio digital vocês entregam? <span class="arrow">▼</span></summary>
+      <p>Entregamos o cardápio em formatos otimizados para o seu uso: <strong>PDF interativo de alta qualidade</strong> (ideal para WhatsApp Business e e-mail) e <strong>Imagens PNG/JPEG</strong> (para uso rápido no Instagram Stories, Google Fotos e Google Localização). Ele é feito para funcionar perfeitamente onde o seu cliente está.</p>
+    </details>
+
+    <details>
+      <summary>O preço inclui a criação das fotos ou dos textos? <span class="arrow">▼</span></summary>
+      <p><strong>Não.</strong> O serviço inclui a <strong>montagem profissional</strong> (design, organização e diagramação) dos textos e fotos que você já possui. Para garantir a entrega em poucas horas, o cliente deve nos fornecer o material pronto.</p>
+    </details>
+
+    <details>
+      <summary>Em quanto tempo meu cardápio fica pronto? <span class="arrow">▼</span></summary>
+      <p>Priorizamos a agilidade! Após você nos enviar todo o material (textos e fotos) e aprovar o rascunho inicial, a <strong>entrega final é feita em até 3h30</strong> (três horas e meia), dependendo do volume atual de pedidos.</p>
+    </details>
+
+    <details>
+      <summary>Como funciona a política de atualização pela metade do preço? <span class="arrow">▼</span></summary>
+      <p>Para ajudar o seu negócio a crescer sem preocupações, a <strong>primeira grande atualização</strong> que você solicitar (ex: mudança de preços ou inclusão de novos produtos) terá <strong>50% de desconto</strong> sobre o valor original pago pelo serviço.</p>
+    </details>
+
+    <details>
+      <summary>Se eu não gostar do resultado final, o que acontece? <span class="arrow">▼</span></summary>
+      <p>Nosso processo inclui a <strong>aprovação do rascunho</strong> antes da finalização, garantindo que você tenha controle total sobre a organização. Se, após a entrega, houver qualquer ajuste fino necessário, fazemos as <strong>pequenas correções</strong> para garantir sua total satisfação.</p>
+    </details>
+
+    <details>
+      <summary>Quais formatos de cardápio digital vocês entregam? <span class="arrow">▼</span></summary>
+      <p>Entregamos o cardápio em formatos otimizados para o seu uso: <strong>PDF interativo de alta qualidade</strong> (ideal para WhatsApp Business e e-mail) e <strong>Imagens PNG/JPEG</strong> (para uso rápido no Instagram Stories, Google Fotos e Google Localização). Ele é feito para funcionar perfeitamente onde o seu cliente está.</p>
+    </details>
+
+    <details>
+      <summary>O preço inclui a criação das fotos ou dos textos? <span class="arrow">▼</span></summary>
+      <p><strong>Não.</strong> O serviço inclui a <strong>montagem profissional</strong> (design, organização e diagramação) dos textos e fotos que você já possui. Para garantir a entrega em poucas horas, o cliente deve nos fornecer o material pronto.</p>
+    </details>
+
+    <details>
+      <summary>Em quanto tempo meu cardápio fica pronto? <span class="arrow">▼</span></summary>
+      <p>Priorizamos a agilidade! Após você nos enviar todo o material (textos e fotos) e aprovar o rascunho inicial, a <strong>entrega final é feita em até 3h30</strong> (três horas e meia), dependendo do volume atual de pedidos.</p>
+    </details>
+
+    <details>
+      <summary>Como funciona a política de atualização pela metade do preço? <span class="arrow">▼</span></summary>
+      <p>Para ajudar o seu negócio a crescer sem preocupações, a <strong>primeira grande atualização</strong> que você solicitar (ex: mudança de preços ou inclusão de novos produtos) terá <strong>50% de desconto</strong> sobre o valor original pago pelo serviço.</p>
+    </details>
+
+    <details>
+      <summary>Se eu não gostar do resultado final, o que acontece? <span class="arrow">▼</span></summary>
+      <p>Nosso processo inclui a <strong>aprovação do rascunho</strong> antes da finalização, garantindo que você tenha controle total sobre a organização. Se, após a entrega, houver qualquer ajuste fino necessário, fazemos as <strong>pequenas correções</strong> para garantir sua total satisfação.</p>
+    </details>
+
+    <details>
+      <summary>Quais formatos de cardápio digital vocês entregam? <span class="arrow">▼</span></summary>
+      <p>Entregamos o cardápio em formatos otimizados para o seu uso: <strong>PDF interativo de alta qualidade</strong> (ideal para WhatsApp Business e e-mail) e <strong>Imagens PNG/JPEG</strong> (para uso rápido no Instagram Stories, Google Fotos e Google Localização). Ele é feito para funcionar perfeitamente onde o seu cliente está.</p>
+    </details>
+
+    <details>
+      <summary>O preço inclui a criação das fotos ou dos textos? <span class="arrow">▼</span></summary>
+      <p><strong>Não.</strong> O serviço inclui a <strong>montagem profissional</strong> (design, organização e diagramação) dos textos e fotos que você já possui. Para garantir a entrega em poucas horas, o cliente deve nos fornecer o material pronto.</p>
+    </details>
+
+    <details>
+      <summary>Em quanto tempo meu cardápio fica pronto? <span class="arrow">▼</span></summary>
+      <p>Priorizamos a agilidade! Após você nos enviar todo o material (textos e fotos) e aprovar o rascunho inicial, a <strong>entrega final é feita em até 3h30</strong> (três horas e meia), dependendo do volume atual de pedidos.</p>
+    </details>
+
+    <details>
+      <summary>Como funciona a política de atualização pela metade do preço? <span class="arrow">▼</span></summary>
+      <p>Para ajudar o seu negócio a crescer sem preocupações, a <strong>primeira grande atualização</strong> que você solicitar (ex: mudança de preços ou inclusão de novos produtos) terá <strong>50% de desconto</strong> sobre o valor original pago pelo serviço.</p>
+    </details>
+
+    <details>
+      <summary>Se eu não gostar do resultado final, o que acontece? <span class="arrow">▼</span></summary>
+      <p>Nosso processo inclui a <strong>aprovação do rascunho</strong> antes da finalização, garantindo que você tenha controle total sobre a organização. Se, após a entrega, houver qualquer ajuste fino necessário, fazemos as <strong>pequenas correções</strong> para garantir sua total satisfação.</p>
+    </details>
+
+  </div>
+
+</body>
+  </html>
